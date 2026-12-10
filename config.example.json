@@ -1,0 +1,5 @@
+{
+  "input": "data/input.csv",
+  "output": "data/output.csv",
+  "verbose": false
+}
